@@ -1,4 +1,4 @@
-# M for Business: Events
+# socialevents.cz (M for Business)
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,54 +64,87 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-M for Business: Events is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+socialevents.cz is a calendar of social events in Prague, other Czech cities and abroad, run by M (Harambe Czech s.r.o.), the company behind the M and M Perfect Strangers apps. Organizers publish events through M for Business. It offers an open, keyless JSON events API, an organizer REST API and two MCP servers (public event search, and an OAuth one for organizers).
 
-**Areas:** Company
+**Areas:** Company · Events · Calendar · CzechRepublic · Social · API
 
-## M for Business: Events on APIs.io
+## socialevents.cz (M for Business) on APIs.io
 
-Everything profiled for M for Business: Events is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/socialevents-cz/](https://apis.io/providers/socialevents-cz/)** — or go straight to one of the APIs or properties below.
+Everything profiled for socialevents.cz (M for Business) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/socialevents-cz/](https://apis.io/providers/socialevents-cz/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [socialevents.cz Open Events API](https://apis.io/apis/socialevents-cz/events-api/) — Keyless JSON API (CORS) for searching upcoming social events by city, country, date, topic, price and format; 30 requests a minute per IP, data refreshed…
+- [M for Business Organizer API](https://apis.io/apis/socialevents-cz/organizer-api/) — REST API for organizers to create and manage their own events on socialevents.cz.
+- [M for Business MCP API](https://apis.io/apis/socialevents-cz/mcp-api/) — MCP server providing event search and organizer OAuth endpoints.
+- [socialevents.cz Open Events API](https://apis.io/apis/socialevents-cz/events-api/) — Keyless JSON API (CORS) for searching upcoming social events by city, country, date, topic, price and format; 30 requests a minute per IP, data refreshed…
+- [M for Business Organizer API](https://apis.io/apis/socialevents-cz/organizer-api/) — REST API for organizers to create and manage their own events on socialevents.cz.
+- [socialevents.cz (M for Business) API](https://apis.io/apis/socialevents-cz/socialevents-cz-api/) — socialevents.cz (M for Business) API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-31); not the provider's…
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [PatchEventsIdRequest](https://apis.io/schemas/socialevents-cz/socialevents-cz-patch-events-id-request/)
+- [PostApiEventsV1EventsRequest](https://apis.io/schemas/socialevents-cz/socialevents-cz-post-api-events-v1-events-request/)
+- [PostApiEventsV1PartnerExportRequest](https://apis.io/schemas/socialevents-cz/socialevents-cz-post-api-events-v1-partner-export-request/)
+- [PostApiV2LivePollSaveRequest](https://apis.io/schemas/socialevents-cz/socialevents-cz-post-api-v2-live-poll-save-request/)
+- [PostApiV2ToolsRequest](https://apis.io/schemas/socialevents-cz/socialevents-cz-post-api-v2-tools-request/)
+- [PostEventsRequest](https://apis.io/schemas/socialevents-cz/socialevents-cz-post-events-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Socialevents Cz Context](https://apis.io/jsonld/socialevents-cz/socialevents-cz-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [socialevents.cz (M for Business) API Rules](https://apis.io/rules/socialevents-cz/socialevents-cz-rules/)
+
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [M for Business: Events Domain Security](https://apis.io/security/socialevents-cz/socialevents-cz-domain-security/)
+- [socialevents.cz (M for Business) Domain Security](https://apis.io/security/socialevents-cz/socialevents-cz-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://socialevents.cz/)
+- [Documentation](https://socialevents.cz/developers)
 - [Support](https://socialevents.cz/support)
 - [Terms of service](https://socialevents.cz/business/terms)
 - [Privacy policy](https://socialevents.cz/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 9.8** — minimal · rubric 0.46.0 · scored 2026-12-31
+**Kin Score 41.3** — developing · rubric 0.46.2 · scored 2026-12-31
 
 | Facet | Score |
 |---|---|
-| Discoverability | 37.5 |
-| Contract quality | 0.0 |
-| Contract governance | 0.0 |
+| Discoverability | 76.7 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 14.0 |
+| Developer ergonomics | 23.3 |
 | Access clarity | 17.0 |
 
-**Agent readiness 14.8** — agent-aware
+**Agent readiness 34.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
+| Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
@@ -124,11 +157,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
-| Protected Resource Metadata | — |
+| Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | mostly (partial credit) |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
@@ -145,7 +178,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Billing Self Service API | na |
 | Account Automation | na |
 
-**Regulatory alignment 14.1** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/socialevents-cz/](https://apis.io/providers/socialevents-cz/).
 
@@ -153,7 +186,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for M for Business: Events: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for socialevents.cz (M for Business): the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
